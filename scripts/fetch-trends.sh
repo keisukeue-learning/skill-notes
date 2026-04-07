@@ -37,7 +37,8 @@ curl -s "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=25" \
       category: "tech",
       points: .points,
       comments: .num_comments,
-      link: ("https://news.ycombinator.com/item?id=" + .objectID)
+      link: ("https://news.ycombinator.com/item?id=" + .objectID),
+      summary: (if .story_text then (.story_text | gsub("<[^>]*>"; "") | .[:200]) else null end)
     }]' > "$TMP_DIR/hn.json" 2>/dev/null &
 
 echo -e "${YELLOW}[2/5]${NC} Reddit AI..."
@@ -52,7 +53,8 @@ done) | jq -s '[.[].data.children[]? | {
     category: "ai",
     points: .data.ups,
     comments: .data.num_comments,
-    link: (if .data.url_overridden_by_dest then .data.url_overridden_by_dest else ("https://www.reddit.com" + .data.permalink) end)
+    link: (if .data.url_overridden_by_dest then .data.url_overridden_by_dest else ("https://www.reddit.com" + .data.permalink) end),
+    summary: (if .data.selftext and (.data.selftext | length) > 0 then (.data.selftext | .[:200]) else null end)
   }]' > "$TMP_DIR/reddit_ai.json" 2>/dev/null &
 
 echo -e "${YELLOW}[3/5]${NC} Reddit Games & Graphics..."
@@ -67,7 +69,8 @@ done) | jq -s '[.[].data.children[]? | {
     category: "graphics",
     points: .data.ups,
     comments: .data.num_comments,
-    link: (if .data.url_overridden_by_dest then .data.url_overridden_by_dest else ("https://www.reddit.com" + .data.permalink) end)
+    link: (if .data.url_overridden_by_dest then .data.url_overridden_by_dest else ("https://www.reddit.com" + .data.permalink) end),
+    summary: (if .data.selftext and (.data.selftext | length) > 0 then (.data.selftext | .[:200]) else null end)
   }]' > "$TMP_DIR/reddit_gfx.json" 2>/dev/null &
 
 echo -e "${YELLOW}[4/5]${NC} Reddit Science & Productivity..."
@@ -82,7 +85,8 @@ done) | jq -s '[.[].data.children[]? | {
     category: "science",
     points: .data.ups,
     comments: .data.num_comments,
-    link: (if .data.url_overridden_by_dest then .data.url_overridden_by_dest else ("https://www.reddit.com" + .data.permalink) end)
+    link: (if .data.url_overridden_by_dest then .data.url_overridden_by_dest else ("https://www.reddit.com" + .data.permalink) end),
+    summary: (if .data.selftext and (.data.selftext | length) > 0 then (.data.selftext | .[:200]) else null end)
   }]' > "$TMP_DIR/reddit_sci.json" 2>/dev/null &
 
 echo -e "${YELLOW}[5/5]${NC} Dev.to..."
@@ -96,7 +100,8 @@ curl -s "https://dev.to/api/articles?per_page=15&top=1" \
       points: .positive_reactions_count,
       comments: .comments_count,
       link: .url,
-      tags: (.tag_list // [])
+      tags: (.tag_list // []),
+      summary: (if .description and (.description | length) > 0 then (.description | .[:200]) else null end)
     }]' > "$TMP_DIR/devto.json" 2>/dev/null &
 
 wait

@@ -48,6 +48,74 @@ app.get("/api/notes", (req, res) => {
   res.json(notes);
 });
 
+// GET /api/summarize?url=... — fetch og:description from article URL
+app.get("/api/summarize", async (req, res) => {
+  const { url } = req.query;
+  if (!url) return res.status(400).json({ error: "url required" });
+
+  try {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 5000);
+
+    const resp = await fetch(url, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) skill-notes/1.0",
+        Accept: "text/html",
+      },
+    });
+    clearTimeout(timeout);
+
+    // Only read first 50KB to find meta tags quickly
+    const reader = resp.body.getReader();
+    const decoder = new TextDecoder();
+    let html = "";
+    while (html.length < 50000) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      html += decoder.decode(value, { stream: true });
+    }
+    reader.cancel();
+
+    // Try og:description first, then meta description
+    let summary = null;
+
+    const ogMatch = html.match(
+      /<meta[^>]+property=["']og:description["'][^>]+content=["']([^"']+)["']/i
+    ) || html.match(
+      /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:description["']/i
+    );
+    if (ogMatch) summary = ogMatch[1];
+
+    if (!summary) {
+      const metaMatch = html.match(
+        /<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']/i
+      ) || html.match(
+        /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']description["']/i
+      );
+      if (metaMatch) summary = metaMatch[1];
+    }
+
+    // Decode HTML entities
+    if (summary) {
+      summary = summary
+        .replace(/&amp;/g, "&")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'")
+        .replace(/&#x27;/g, "'")
+        .replace(/&#x2F;/g, "/");
+      if (summary.length > 250) summary = summary.slice(0, 250) + "...";
+    }
+
+    res.json({ summary: summary || null });
+  } catch {
+    res.json({ summary: null });
+  }
+});
+
 // POST /api/keep — save an item as a note
 app.post("/api/keep", (req, res) => {
   const { item, category } = req.body;
@@ -66,6 +134,10 @@ app.post("/api/keep", (req, res) => {
   const date = new Date().toISOString().slice(0, 10);
   const filename = `${date}-${slug}.md`;
 
+  const summaryBlock = item.summary
+    ? `\n## Summary\n\n${item.summary}\n`
+    : "";
+
   const md = `# ${item.title}
 
 - **Source:** ${item.source}
@@ -73,7 +145,7 @@ app.post("/api/keep", (req, res) => {
 - **Points:** ${item.points || "N/A"} | **Comments:** ${item.comments || "N/A"}
 - **Link:** ${item.link || item.url}
 - **Saved:** ${new Date().toISOString()}
-
+${summaryBlock}
 ---
 
 > Curated from skill-notes trend feed

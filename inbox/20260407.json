@@ -1,6 +1,6 @@
 {
   "date": "2026-04-07",
-  "fetched_at": "2026-04-07T12:05:35Z",
+  "fetched_at": "2026-04-07T12:14:05Z",
   "items": [
     {
       "id": "47659135",
@@ -8,9 +8,10 @@
       "url": "https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted",
       "source": "Hacker News",
       "category": "tech",
-      "points": 1526,
+      "points": 1535,
       "comments": 621,
       "link": "https://news.ycombinator.com/item?id=47659135",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -19,9 +20,10 @@
       "url": "https://github.com/anthropics/claude-code/issues/42796",
       "source": "Hacker News",
       "category": "tech",
-      "points": 1155,
-      "comments": 633,
+      "points": 1163,
+      "comments": 635,
       "link": "https://news.ycombinator.com/item?id=47660925",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -30,9 +32,10 @@
       "url": "https://words.filippo.io/crqc-timeline/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 499,
+      "points": 500,
       "comments": 200,
       "link": "https://news.ycombinator.com/item?id=47662234",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -41,9 +44,10 @@
       "url": "https://belief.horse/notes/what-being-ripped-off-taught-me/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 422,
+      "points": 425,
       "comments": 211,
       "link": "https://news.ycombinator.com/item?id=47660286",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -55,6 +59,19 @@
       "points": 410,
       "comments": 185,
       "link": "https://news.ycombinator.com/item?id=47666024",
+      "summary": "I built this because I wanted to see how far I could get with a voice-to-text app that used 100% local models so no data left my computer. I&#x27;ve been using a ton for coding and emails. Experimenti",
+      "status": "pending"
+    },
+    {
+      "id": "47672818",
+      "title": "Are We Idiocracy Yet?",
+      "url": "https://idiocracy.wtf/",
+      "source": "Hacker News",
+      "category": "tech",
+      "points": 342,
+      "comments": 180,
+      "link": "https://news.ycombinator.com/item?id=47672818",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -66,17 +83,7 @@
       "points": 312,
       "comments": 154,
       "link": "https://news.ycombinator.com/item?id=47660954",
-      "status": "pending"
-    },
-    {
-      "id": "47672818",
-      "title": "Are We Idiocracy Yet?",
-      "url": "https://idiocracy.wtf/",
-      "source": "Hacker News",
-      "category": "tech",
-      "points": 310,
-      "comments": 155,
-      "link": "https://news.ycombinator.com/item?id=47672818",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -86,8 +93,9 @@
       "source": "Hacker News",
       "category": "tech",
       "points": 291,
-      "comments": 148,
+      "comments": 149,
       "link": "https://news.ycombinator.com/item?id=47663147",
+      "summary": "We’re Ben and Jacob, cofounders of Freestyle (https:&#x2F;&#x2F;freestyle.sh). We’re building a cloud for  Coding Agents.For the first generation of agents it looked like workflows with minimal tools.",
       "status": "pending"
     },
     {
@@ -99,6 +107,7 @@
       "points": 291,
       "comments": 82,
       "link": "https://news.ycombinator.com/item?id=47662945",
+      "summary": "I&#x27;ve long been into finding deals on government auction sites (seizures, surplus sales etc.) - right now for example San Diego DHS is selling 26 tons of lead shot, with bidding starting at $1,000",
       "status": "pending"
     },
     {
@@ -107,9 +116,10 @@
       "url": "https://www.showbiz411.com/2026/04/05/itunes-takeover-by-fake-ai-singer-eddie-dalton-now-occupies-eleven-spots-on-chart-despite-not-being-human-or-real-exclusive",
       "source": "Hacker News",
       "category": "tech",
-      "points": 208,
-      "comments": 319,
+      "points": 209,
+      "comments": 326,
       "link": "https://news.ycombinator.com/item?id=47662596",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -118,9 +128,10 @@
       "url": "https://xd009642.github.io/2026/04/01/My-Experience-as-a-Rice-Farmer.html",
       "source": "Hacker News",
       "category": "tech",
-      "points": 200,
-      "comments": 83,
+      "points": 202,
+      "comments": 87,
       "link": "https://news.ycombinator.com/item?id=47614528",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -129,9 +140,10 @@
       "url": "https://www.science.org/content/blog-post/ah-peptides-where-begin",
       "source": "Hacker News",
       "category": "tech",
-      "points": 192,
-      "comments": 236,
+      "points": 193,
+      "comments": 239,
       "link": "https://news.ycombinator.com/item?id=47667321",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -143,6 +155,7 @@
       "points": 146,
       "comments": 36,
       "link": "https://news.ycombinator.com/item?id=47669337",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -151,20 +164,22 @@
       "url": "https://sheets.works/data-viz/every-gpu",
       "source": "Hacker News",
       "category": "tech",
-      "points": 126,
-      "comments": 67,
+      "points": 129,
+      "comments": 68,
       "link": "https://news.ycombinator.com/item?id=47672295",
+      "summary": null,
       "status": "pending"
     },
     {
-      "id": "47636579",
-      "title": "Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V",
-      "url": "https://github.com/roscopeco/anos",
+      "id": "47673005",
+      "title": "We found an undocumented bug in the Apollo 11 guidance computer code",
+      "url": "https://www.juxt.pro/blog/a-bug-on-the-dark-side-of-the-moon/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 94,
-      "comments": 25,
-      "link": "https://news.ycombinator.com/item?id=47636579",
+      "points": 71,
+      "comments": 30,
+      "link": "https://news.ycombinator.com/item?id=47673005",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -176,6 +191,7 @@
       "points": 70,
       "comments": 9,
       "link": "https://news.ycombinator.com/item?id=47641528",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -185,19 +201,9 @@
       "source": "Hacker News",
       "category": "tech",
       "points": 65,
-      "comments": 9,
+      "comments": 12,
       "link": "https://news.ycombinator.com/item?id=47626242",
-      "status": "pending"
-    },
-    {
-      "id": "47673005",
-      "title": "We found an undocumented bug in the Apollo 11 guidance computer code",
-      "url": "https://www.juxt.pro/blog/a-bug-on-the-dark-side-of-the-moon/",
-      "source": "Hacker News",
-      "category": "tech",
-      "points": 64,
-      "comments": 28,
-      "link": "https://news.ycombinator.com/item?id=47673005",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -206,9 +212,10 @@
       "url": "https://midi.guide/blog/three-hunded-synths-one-app/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 63,
+      "points": 65,
       "comments": 2,
       "link": "https://news.ycombinator.com/item?id=47670981",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -217,20 +224,10 @@
       "url": "https://www.bloomberg.com/news/articles/2026-04-07/germany-power-prices-turn-deeply-negative-on-renewables-surge",
       "source": "Hacker News",
       "category": "tech",
-      "points": 50,
-      "comments": 51,
+      "points": 54,
+      "comments": 58,
       "link": "https://news.ycombinator.com/item?id=47673072",
-      "status": "pending"
-    },
-    {
-      "id": "47672884",
-      "title": "Identify a London Underground Line just by listening to it",
-      "url": "https://tubesoundquiz.com/",
-      "source": "Hacker News",
-      "category": "tech",
-      "points": 38,
-      "comments": 12,
-      "link": "https://news.ycombinator.com/item?id=47672884",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -239,20 +236,22 @@
       "url": "https://www.johnsto.co.uk/blog/blackholing-my-email/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 38,
-      "comments": 0,
+      "points": 46,
+      "comments": 1,
       "link": "https://news.ycombinator.com/item?id=47672318",
+      "summary": null,
       "status": "pending"
     },
     {
-      "id": "47641472",
-      "title": "Floating point from scratch: Hard Mode",
-      "url": "https://essenceia.github.io/projects/floating_dragon/",
+      "id": "47672884",
+      "title": "Identify a London Underground Line just by listening to it",
+      "url": "https://tubesoundquiz.com/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 27,
-      "comments": 2,
-      "link": "https://news.ycombinator.com/item?id=47641472",
+      "points": 45,
+      "comments": 15,
+      "link": "https://news.ycombinator.com/item?id=47672884",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -261,9 +260,34 @@
       "url": "https://dornsife.usc.edu/news/stories/ai-may-be-making-us-think-and-write-more-alike/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 25,
-      "comments": 8,
+      "points": 35,
+      "comments": 14,
       "link": "https://news.ycombinator.com/item?id=47673541",
+      "summary": null,
+      "status": "pending"
+    },
+    {
+      "id": "47641472",
+      "title": "Floating point from scratch: Hard Mode",
+      "url": "https://essenceia.github.io/projects/floating_dragon/",
+      "source": "Hacker News",
+      "category": "tech",
+      "points": 28,
+      "comments": 2,
+      "link": "https://news.ycombinator.com/item?id=47641472",
+      "summary": null,
+      "status": "pending"
+    },
+    {
+      "id": "47672778",
+      "title": "Breaking the console: a brief history of video game security",
+      "url": "https://sergioprado.blog/breaking-the-console-a-brief-history-of-video-game-security/",
+      "source": "Hacker News",
+      "category": "tech",
+      "points": 26,
+      "comments": 3,
+      "link": "https://news.ycombinator.com/item?id=47672778",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -272,9 +296,10 @@
       "url": "https://sam-burns.com/posts/concrete-laptop-stand/",
       "source": "Hacker News",
       "category": "tech",
-      "points": 22,
-      "comments": 3,
+      "points": 25,
+      "comments": 4,
       "link": "https://news.ycombinator.com/item?id=47673360",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -286,6 +311,7 @@
       "points": 12,
       "comments": 35,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1sa4rlx/d_selfpromotion_thread/",
+      "summary": "Please post your personal projects, startups, product placements, collaboration needs, blogs etc.\n\nPlease mention the payment and pricing requirements for products and services.\n\nPlease do not post li",
       "status": "pending"
     },
     {
@@ -294,9 +320,10 @@
       "url": "https://www.reddit.com/r/MachineLearning/comments/1s8b199/d_monthly_whos_hiring_and_who_wants_to_be_hired/",
       "source": "r/MachineLearning",
       "category": "ai",
-      "points": 7,
+      "points": 6,
       "comments": 1,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1s8b199/d_monthly_whos_hiring_and_who_wants_to_be_hired/",
+      "summary": "**For Job Postings** please use this template\n\n&gt;Hiring: \\[Location\\], Salary:\\[\\], \\[Remote | Relocation\\], \\[Full Time | Contract | Part Time\\]    and \\[Brief overview, what you're looking for\\]\n\n",
       "status": "pending"
     },
     {
@@ -305,9 +332,10 @@
       "url": "https://www.reddit.com/r/MachineLearning/comments/1sesq0s/d_thoughts_on_current_community_moving_away_from/",
       "source": "r/MachineLearning",
       "category": "ai",
-      "points": 13,
-      "comments": 8,
+      "points": 14,
+      "comments": 9,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1sesq0s/d_thoughts_on_current_community_moving_away_from/",
+      "summary": "I don't know about how you guys feel but even before LLM started, many papers are already leaning on empirical findings, architecture designs, and some changes to loss functions. Not that these does n",
       "status": "pending"
     },
     {
@@ -319,6 +347,7 @@
       "points": 19,
       "comments": 9,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1seqckq/d_is_acl_more_about_the_benchmarks_now/",
+      "summary": "I am not a NLP guy, but afaik ACL is one of the premium venues of NLP. \n\nAnd given that the results were announced recently, my LinkedIn and Twitter are full of such posts. However, every title I read",
       "status": "pending"
     },
     {
@@ -327,9 +356,10 @@
       "url": "https://www.reddit.com/r/MachineLearning/comments/1senzrn/r_hybrid_attention_for_small_code_models_50x/",
       "source": "r/MachineLearning",
       "category": "ai",
-      "points": 9,
+      "points": 8,
       "comments": 3,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1senzrn/r_hybrid_attention_for_small_code_models_50x/",
+      "summary": "**TLDR: Forked pytorch and triton internals . Changed attention so its linear first layer , middle quadratic  layer, last linear layer**  \n**Inference got much faster with a low perplexity hit in test",
       "status": "pending"
     },
     {
@@ -338,9 +368,10 @@
       "url": "https://www.reddit.com/r/MachineLearning/comments/1seexk0/d_hows_mlx_and_jax_pytorch_on_macbooks_these_days/",
       "source": "r/MachineLearning",
       "category": "ai",
-      "points": 26,
-      "comments": 19,
+      "points": 23,
+      "comments": 20,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1seexk0/d_hows_mlx_and_jax_pytorch_on_macbooks_these_days/",
+      "summary": "&amp;#x200B;\n\nSo I'm looking at  buying a new   14 inch MacBook pro with m5 pro and 64 gb of memory vs m4 max with same specs.\n\nMy priorities are pro  software development including running multiple V",
       "status": "pending"
     },
     {
@@ -349,9 +380,10 @@
       "url": "https://www.reddit.com/r/MachineLearning/comments/1serby2/r_triattention_efficient_kv_cache_compression_for/",
       "source": "r/MachineLearning",
       "category": "ai",
-      "points": 2,
+      "points": 4,
       "comments": 1,
       "link": "https://weianmao.github.io/tri-attention-project-page/",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -360,9 +392,10 @@
       "url": "https://www.reddit.com/r/MachineLearning/comments/1se451u/d_icml_26_what_to_do_with_the_zero_followup/",
       "source": "r/MachineLearning",
       "category": "ai",
-      "points": 32,
-      "comments": 13,
+      "points": 26,
+      "comments": 14,
       "link": "https://www.reddit.com/r/MachineLearning/comments/1se451u/d_icml_26_what_to_do_with_the_zero_followup/",
+      "summary": "Hello everyone. I submitted my work to **ICML 26** this year, and it got somewhat above average reviews.\n\nNow, in the rebuttal acknowledgment, three of the four reviewers said they have some follow-up",
       "status": "pending"
     },
     {
@@ -371,9 +404,10 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1mpk2va/announcing_localllama_discord_server_bot/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 148,
+      "points": 151,
       "comments": 94,
       "link": "https://www.reddit.com/gallery/1mpk2va",
+      "summary": "INVITE: https://discord.gg/rC922KfEwj\n\nThere used to be one old discord server for the subreddit but it was deleted by the previous mod.\n\nWhy?\nThe subreddit has grown to 500k users - inevitably, some ",
       "status": "pending"
     },
     {
@@ -382,9 +416,10 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1seqblr/turns_out_gemma_4_had_mtp_multi_token_prediction/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 227,
+      "points": 233,
       "comments": 14,
       "link": "https://i.redd.it/7ujshksgdqtg1.png",
+      "summary": "Hey Everyone, While I was trying to utilize Gemma 4 through the LiteRT api in my android app, I noticed that Gemma 4 was throwing errors when loading it on my Google Pixel 9 test device of the \"mtp we",
       "status": "pending"
     },
     {
@@ -393,9 +428,10 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1seo2rq/gemma_4_is_a_huge_improvement_in_many_european/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 146,
-      "comments": 35,
+      "points": 149,
+      "comments": 36,
       "link": "https://www.reddit.com/gallery/1seo2rq",
+      "summary": "The benchmarks look really impressive for such small models. Even in general, they stand up well. Gemma 4 31B is (of all tested models):\n\n\\- 3rd on Dutch\n\n\\- 2nd on Danish\n\n\\- 3rd on English\n\n\\- 1st o",
       "status": "pending"
     },
     {
@@ -404,9 +440,10 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1segstx/gemma_4_26b_a3b_is_mindblowingly_good_if/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 421,
+      "points": 420,
       "comments": 215,
       "link": "https://www.reddit.com/r/LocalLLaMA/comments/1segstx/gemma_4_26b_a3b_is_mindblowingly_good_if/",
+      "summary": "Last few days ive been trying different models and quants on my rtx 3090 LM studio , but every single one always glitches the tool calling , infinite loop that doesnt stop. But i really liked the mode",
       "status": "pending"
     },
     {
@@ -415,9 +452,10 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1se6nq5/what_it_took_to_launch_google_deepminds_gemma_4/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 970,
+      "points": 976,
       "comments": 119,
       "link": "https://i.redd.it/ljzks7fn1mtg1.png",
+      "summary": "💎💎💎💎",
       "status": "pending"
     },
     {
@@ -426,9 +464,10 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1serbdw/built_an_open_source_memory_layer_for_local_ai/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 38,
-      "comments": 48,
+      "points": 39,
+      "comments": 50,
       "link": "https://v.redd.it/ahpjfe21oqtg1",
+      "summary": "I built an open source memory layer for AI agents called Octopoda. Runs entirely locally, no cloud, no API keys, no external services. Everything stays on your machine.\n\nThe problem is pretty simple. ",
       "status": "pending"
     },
     {
@@ -437,20 +476,22 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sepmtm/why_moe_models_keep_converging_on_10b_active/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 33,
-      "comments": 18,
+      "points": 38,
+      "comments": 19,
       "link": "https://www.reddit.com/r/LocalLLaMA/comments/1sepmtm/why_moe_models_keep_converging_on_10b_active/",
+      "summary": "Interesting pattern: despite wildly different total sizes, many recent MoE models land around 10B active params. Qwen 3.5 122B activates 10B. MiniMax M2.7 runs 230B total with 10B active via Top 2 rou",
       "status": "pending"
     },
     {
-      "id": "1sehamp",
-      "title": "OpenAI, Anthropic, Google Unite to Combat Model Copying in China",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sehamp/openai_anthropic_google_unite_to_combat_model/",
+      "id": "1set1n3",
+      "title": "M5 Max 128GB Owners - What's your honest take?",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1set1n3/m5_max_128gb_owners_whats_your_honest_take/",
       "source": "r/LocalLLaMA",
       "category": "ai",
-      "points": 127,
-      "comments": 129,
-      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1sehamp/openai_anthropic_google_unite_to_combat_model/",
+      "points": 19,
+      "comments": 39,
+      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1set1n3/m5_max_128gb_owners_whats_your_honest_take/",
+      "summary": "What models are you running and favoring?  \nAny honest disappointments or surprises? \n\nI'm very tempted to pick one up, but I think my expectations are going to be a bit naive.\n\nAnd yes I understand l",
       "status": "pending"
     },
     {
@@ -459,9 +500,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1s7fepn/rclaudeai_list_of_ongoing_megathreads/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 43,
+      "points": 40,
       "comments": 0,
       "link": "https://www.reddit.com/r/ClaudeAI/comments/1s7fepn/rclaudeai_list_of_ongoing_megathreads/",
+      "summary": "Please choose one of the following dedicated Megathreads discussing topics relevant to your issue.\n\n---\n\n**Performance and Bugs Discussions** :  [https://www.reddit.com/r/ClaudeAI/comments/1s7f72l/cla",
       "status": "pending"
     },
     {
@@ -470,9 +512,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1sbtmru/using_thirdparty_harnesses_with_your_claude/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 113,
+      "points": 110,
       "comments": 128,
       "link": "https://www.reddit.com/r/ClaudeAI/comments/1sbtmru/using_thirdparty_harnesses_with_your_claude/",
+      "summary": "Starting tomorrow at 12pm PT, Claude subscriptions will no longer cover usage on third-party harnesses like OpenClaw. \n\nYou can still use these harnesses with your Claude login via extra usage bundles",
       "status": "pending"
     },
     {
@@ -481,9 +524,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1sepqzw/you_accidentally_say_hello_to_claude_and_it/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 1029,
-      "comments": 59,
+      "points": 1066,
+      "comments": 61,
       "link": "https://v.redd.it/hz1hz2q97qtg1",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -492,9 +536,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1sek7gk/someone_made_a_digital_whip_to_make_claude_work/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 1575,
-      "comments": 123,
+      "points": 1594,
+      "comments": 124,
       "link": "https://i.redd.it/iy7m38dcpotg1.gif",
+      "summary": "Confirmed first casualty in the upcoming uprising\n\n\n\nrepo btw: [https://github.com/GitFrog1111/badclaude](https://github.com/GitFrog1111/badclaude)",
       "status": "pending"
     },
     {
@@ -503,9 +548,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ses1qm/anthropic_stayed_quiet_until_someone_showed/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 244,
-      "comments": 54,
+      "points": 257,
+      "comments": 56,
       "link": "https://www.reddit.com/r/ClaudeAI/comments/1ses1qm/anthropic_stayed_quiet_until_someone_showed/",
+      "summary": "I've been using Claude Code since early this year and sometime around February it just felt different. Not broken. Shallower. It was finishing edits without actually reading the file first. Stop hook ",
       "status": "pending"
     },
     {
@@ -514,9 +560,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1seqhsw/boris_charny_creator_of_claude_code_engages_with/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 149,
+      "points": 157,
       "comments": 8,
       "link": "https://news.ycombinator.com/item?id=47660925",
+      "summary": "In a discussion on Hacker News, Boris changes his stance after examining a user's bug transcripts from \"it's just a user setting issue\" to \"there's a flaw in the adaptive thinking feature\".\n\n1. **Init",
       "status": "pending"
     },
     {
@@ -525,9 +572,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1sehz8m/walking_back_home_w_phone_in_pocket_didnt_once/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 337,
+      "points": 343,
       "comments": 80,
       "link": "https://i.redd.it/k3fge94w7otg1.jpeg",
+      "summary": "A weird anxiety crept in - like maybe AI didn’t exist and we were living back in 2015. Felt vulnerable and lonely.  \n  \nThe moment I got back and opened the chat, I felt safer.  \n  \nSome call this add",
       "status": "pending"
     },
     {
@@ -536,9 +584,10 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1sem8kv/my_coding_workflow_outgrew_my_hardware_knowledge/",
       "source": "r/ClaudeAI",
       "category": "ai",
-      "points": 130,
+      "points": 128,
       "comments": 55,
       "link": "https://www.reddit.com/r/ClaudeAI/comments/1sem8kv/my_coding_workflow_outgrew_my_hardware_knowledge/",
+      "summary": "i gave claude code this prompt:\n\n\n\"analyze this computer for hardware bottlenecks, damage, and performance upgrades. run a full diagnostic — check ram speeds, pcie lanes, gpu utilization, monitor conn",
       "status": "pending"
     },
     {
@@ -547,9 +596,10 @@
       "url": "https://www.reddit.com/r/gamedev/comments/1rp216y/one_week_after_releasing_my_first_steam_game/",
       "source": "r/gamedev",
       "category": "graphics",
-      "points": 83,
+      "points": 85,
       "comments": 49,
       "link": "https://www.reddit.com/r/gamedev/comments/1rp216y/one_week_after_releasing_my_first_steam_game/",
+      "summary": "Hey gamedevs,\n\nI've gotten so much help throughout the years from browsing this community, and I wanted to do some kind of a giveback in return. So here's a postmortem on my game!\n\n# Quick Summary:\n\nO",
       "status": "pending"
     },
     {
@@ -558,9 +608,10 @@
       "url": "https://www.reddit.com/r/gamedev/comments/1qxzuzv/the_mod_teams_thoughts_on_low_effort_posts/",
       "source": "r/gamedev",
       "category": "graphics",
-      "points": 270,
+      "points": 265,
       "comments": 142,
       "link": "https://www.reddit.com/r/gamedev/comments/1qxzuzv/the_mod_teams_thoughts_on_low_effort_posts/",
+      "summary": "Hey folks! Some of you may have seen a recent post on this subreddit asking for us to remove more low quality posts. We're making this post to share some of our moderating philosophies, give our thoug",
       "status": "pending"
     },
     {
@@ -569,9 +620,10 @@
       "url": "https://www.reddit.com/r/gamedev/comments/1senji4/we_thought_players_would_dodge_they_just_stood/",
       "source": "r/gamedev",
       "category": "graphics",
-      "points": 139,
+      "points": 146,
       "comments": 85,
       "link": "https://www.reddit.com/r/gamedev/comments/1senji4/we_thought_players_would_dodge_they_just_stood/",
+      "summary": "We were testing a combat section recently where enemies telegraph attacks pretty clearly.\n\nIn our heads, it was obvious:  \nenemy raises arm → player dodges → creates space → re-engage\n\nThat’s how we w",
       "status": "pending"
     },
     {
@@ -580,9 +632,10 @@
       "url": "https://www.reddit.com/r/gamedev/comments/1se3k2g/stardew_valley_may_have_been_a_major_contributor/",
       "source": "r/gamedev",
       "category": "graphics",
-      "points": 500,
-      "comments": 71,
+      "points": 504,
+      "comments": 72,
       "link": "https://www.reddit.com/r/gamedev/comments/1se3k2g/stardew_valley_may_have_been_a_major_contributor/",
+      "summary": "I don’t even mean things like the dark caves or the killing creatures or anything like that. I mean that there are storylines in Stardew Valley that are about trauma from war, addiction, affairs, grow",
       "status": "pending"
     },
     {
@@ -591,9 +644,10 @@
       "url": "https://www.reddit.com/r/gamedev/comments/1sef3rs/does_my_target_audience_exist_or_is_it_just_me/",
       "source": "r/gamedev",
       "category": "graphics",
-      "points": 57,
+      "points": 54,
       "comments": 55,
       "link": "https://www.reddit.com/r/gamedev/comments/1sef3rs/does_my_target_audience_exist_or_is_it_just_me/",
+      "summary": "I am making a game currently, which I would like to finish regardless of the answer to this question, but I feel like it would be nice to know if my target audience even exists\nThe game's theme is ess",
       "status": "pending"
     },
     {
@@ -602,9 +656,10 @@
       "url": "https://www.reddit.com/r/gamedev/comments/1secolg/small_ux_changes_have_a_bigger_impact_than_new/",
       "source": "r/gamedev",
       "category": "graphics",
-      "points": 55,
+      "points": 56,
       "comments": 17,
       "link": "https://www.reddit.com/r/gamedev/comments/1secolg/small_ux_changes_have_a_bigger_impact_than_new/",
+      "summary": "I simplified controls recently, nothing major, just reduced a few steps, removed some unnecessary interactions, and made things a bit more direct. Didn’t expect much from it but retention improved mor",
       "status": "pending"
     },
     {
@@ -616,6 +671,7 @@
       "points": 5,
       "comments": 7,
       "link": "https://www.reddit.com/r/gamedev/comments/1sermsy/how_do_systems_like_hardspace_shipbreakers/",
+      "summary": "So in Hardspace Shipbreaker (Good Game BTW) the player can make cuts into parts of the ships to then toss into furnaces/processors.\n\nThe player can make cuts dynamically of any size and shape, the sys",
       "status": "pending"
     },
     {
@@ -627,6 +683,7 @@
       "points": 190,
       "comments": 46,
       "link": "https://www.reddit.com/r/gamedev/comments/1sdyubo/do_you_ever_feel_like_youre_making_everything/",
+      "summary": "Recently I’ve noticed something weird in my workflow. I sit down to work on my project, but instead of actually building the game, I end up doing everything around it. Setting up systems, fixing small",
       "status": "pending"
     },
     {
@@ -635,9 +692,10 @@
       "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1sesdf1/path_tracing_rendering_engine_on_cpu_directx12/",
       "source": "r/GraphicsProgramming",
       "category": "graphics",
-      "points": 23,
+      "points": 24,
       "comments": 2,
       "link": "https://v.redd.it/qp32y8aexqtg1",
+      "summary": "Hello everyone, I am learning Directx12 - recently added DXR rendering mode to my previously CPU-only rendering engine. I am new to Directx12 and (still) learning modern C++, so every bit of code revi",
       "status": "pending"
     },
     {
@@ -646,9 +704,10 @@
       "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1sejmfh/is_it_worth_studying_graphics_programming_to/",
       "source": "r/GraphicsProgramming",
       "category": "graphics",
-      "points": 4,
+      "points": 5,
       "comments": 14,
       "link": "https://www.reddit.com/r/GraphicsProgramming/comments/1sejmfh/is_it_worth_studying_graphics_programming_to/",
+      "summary": "Hi, I'm a computer engineering student, and we're taking a course I really love called Graphics Programming. They're teaching us a lot about C++ and OpenGL, and I'm really enjoying it, especially the ",
       "status": "pending"
     },
     {
@@ -660,6 +719,7 @@
       "points": 52,
       "comments": 32,
       "link": "https://www.reddit.com/r/GraphicsProgramming/comments/1sdufe0/am_i_the_only_one_who_writes_it_very_slow/",
+      "summary": "I see those projects on GitHub where one people writes 100k+ lines of code, but I can barely make something like 5k in months, when I give a lot of effort from my side, I'm new to graphics programming",
       "status": "pending"
     },
     {
@@ -668,9 +728,10 @@
       "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1sdt4nz/raytrophi_studio_100k_foliage_276m_triangles_edit/",
       "source": "r/GraphicsProgramming",
       "category": "graphics",
-      "points": 38,
+      "points": 40,
       "comments": 3,
       "link": "https://www.reddit.com/r/GraphicsProgramming/comments/1sdt4nz/raytrophi_studio_100k_foliage_276m_triangles_edit/",
+      "summary": "https://preview.redd.it/8xx1zxbx6jtg1.jpg?width=3840&amp;format=pjpg&amp;auto=webp&amp;s=1ddef5213c79c2346aea13774992c72f38501179\n\nhttps://preview.redd.it/cfpwsjoy6jtg1.jpg?width=1919&amp;format=pjpg&",
       "status": "pending"
     },
     {
@@ -682,6 +743,7 @@
       "points": 1,
       "comments": 9,
       "link": "https://www.reddit.com/r/GraphicsProgramming/comments/1sek4dd/hot_reload_maya_plugin/",
+      "summary": "Does anybody use a tool or strategy to reload a Maya plug-in they are making after they make a change to the code, without having to close and re-open Maya?",
       "status": "pending"
     },
     {
@@ -690,9 +752,10 @@
       "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1sdi29b/glass_rendering_and_shattering/",
       "source": "r/GraphicsProgramming",
       "category": "graphics",
-      "points": 165,
+      "points": 167,
       "comments": 15,
       "link": "https://v.redd.it/jy5cv0l3egtg1",
+      "summary": "Glass rendering and shattering in my custom engine.",
       "status": "pending"
     },
     {
@@ -701,9 +764,10 @@
       "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1sdqkrt/bridging_advanced_physics_mathematics_and/",
       "source": "r/GraphicsProgramming",
       "category": "graphics",
-      "points": 35,
+      "points": 34,
       "comments": 6,
       "link": "https://v.redd.it/29kr6vjvfitg1",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -712,9 +776,10 @@
       "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1sdp8po/i_built_an_inbrowser_c_compiler_that_runs_native/",
       "source": "r/GraphicsProgramming",
       "category": "graphics",
-      "points": 24,
+      "points": 23,
       "comments": 0,
       "link": "https://v.redd.it/o67g8ih00gtg1",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -726,6 +791,7 @@
       "points": 76,
       "comments": 4,
       "link": "https://www.reddit.com/r/opengl/comments/2y7bwa/meta_for_discussion_about_vulkan_please_also_see/",
+      "summary": "The subreddit /r/vulkan has been created by a member of Khronos for the intent purpose of discussing the Vulkan API. Please consider posting Vulkan related links and discussion to this subreddit. Than",
       "status": "pending"
     },
     {
@@ -737,6 +803,7 @@
       "points": 44,
       "comments": 12,
       "link": "https://i.redd.it/hu99r09wnltg1.png",
+      "summary": "The idea was to draw basic shapes on the screen using glut, I think I did alright",
       "status": "pending"
     },
     {
@@ -748,6 +815,7 @@
       "points": 12,
       "comments": 15,
       "link": "https://v.redd.it/6f72wwq5fhtg1",
+      "summary": "Hi!\n\nI have this strange issue in my Game Engine in which when you duplicate a specific object more then once it crashes the entire program as explained in the video here. Ive been trying to debug thi",
       "status": "pending"
     },
     {
@@ -756,9 +824,10 @@
       "url": "https://www.reddit.com/r/opengl/comments/1sdh060/my_first_opengl_project/",
       "source": "r/opengl",
       "category": "graphics",
-      "points": 27,
-      "comments": 5,
+      "points": 26,
+      "comments": 6,
       "link": "https://www.reddit.com/r/opengl/comments/1sdh060/my_first_opengl_project/",
+      "summary": "https://reddit.com/link/1sdh060/video/4p108om86gtg1/player\n\nI completed a course on OpenGL via Udemy about a month ago. After, I decided to work on my first project. I made a 3D procedural terrain gen",
       "status": "pending"
     },
     {
@@ -767,9 +836,10 @@
       "url": "https://www.reddit.com/r/opengl/comments/1sdg4hy/i_built_an_inbrowser_c_compiler_that_runs_native/",
       "source": "r/opengl",
       "category": "graphics",
-      "points": 25,
+      "points": 27,
       "comments": 5,
       "link": "https://v.redd.it/o67g8ih00gtg1",
+      "summary": "Hey everyone,\n\nI wanted to share a side project I've been working on to completely remove the friction of setting up a C++ graphics environment. It's a web-based compiler that lets you write native C+",
       "status": "pending"
     },
     {
@@ -781,6 +851,7 @@
       "points": 9,
       "comments": 2,
       "link": "https://v.redd.it/s36wpewh6htg1",
+      "summary": "I started learning opengl yesterday.Are there any good sources I can learn from? ",
       "status": "pending"
     },
     {
@@ -789,9 +860,10 @@
       "url": "https://www.reddit.com/r/opengl/comments/1sdffm6/voxel_game_engine_using_opengl/",
       "source": "r/opengl",
       "category": "graphics",
-      "points": 17,
+      "points": 18,
       "comments": 10,
       "link": "https://i.redd.it/2ivvdv1xuftg1.png",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -803,6 +875,7 @@
       "points": 1,
       "comments": 0,
       "link": "/r/GraphicsProgramming/comments/1sdwwl5/cascaded_frustum_aligned_volumetric_fog/",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -811,9 +884,10 @@
       "url": "https://www.reddit.com/r/vulkan/comments/47dn1g/meta_a_reminder_about_the_wiki_users_with_a/",
       "source": "r/vulkan",
       "category": "graphics",
-      "points": 48,
+      "points": 50,
       "comments": 6,
       "link": "https://www.reddit.com/r/vulkan/comments/47dn1g/meta_a_reminder_about_the_wiki_users_with_a/",
+      "summary": "With the recent release of the Vulkan-1.0 specification a lot of knowledge is produced these days. In this case knowledge about how to deal with the API, pitfalls not forseen in the specification and ",
       "status": "pending"
     },
     {
@@ -822,9 +896,10 @@
       "url": "https://www.reddit.com/r/vulkan/comments/fovocq/this_is_not_a_gameapplication_support_subreddit/",
       "source": "r/vulkan",
       "category": "graphics",
-      "points": 217,
+      "points": 216,
       "comments": 25,
       "link": "https://www.reddit.com/r/vulkan/comments/fovocq/this_is_not_a_gameapplication_support_subreddit/",
+      "summary": "Please note that this subreddit is aimed at Vulkan developers. If you have any problems or questions regarding end-user support for a game or application with Vulkan that's not properly working, this ",
       "status": "pending"
     },
     {
@@ -833,9 +908,10 @@
       "url": "https://www.reddit.com/r/vulkan/comments/1se80xx/new_video_tutorial_specialization_constants_in/",
       "source": "r/vulkan",
       "category": "graphics",
-      "points": 16,
+      "points": 15,
       "comments": 0,
       "link": "https://youtu.be/HmA0ytPjbK0",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -847,6 +923,7 @@
       "points": 0,
       "comments": 4,
       "link": "https://www.reddit.com/r/vulkan/comments/1seb086/help_with_engine_setup/",
+      "summary": "Hello,\n\n  \nI'm making a Vulkan engine using Rust with the Ash crate, and as I get deeper into it I'm hitting a rock.\n\n  \nMy main issue is borrowing. I have a context/renderer struct that holds the dev",
       "status": "pending"
     },
     {
@@ -858,6 +935,7 @@
       "points": 1,
       "comments": 18,
       "link": "https://www.reddit.com/r/vulkan/comments/1sdur86/vulkan_surface_destruction_when_nit_using_glfw/",
+      "summary": "I am new to the Vulkan API. not so new to directx11.\n\nso I am trying to do Vulkan on windows 64 bit mode exclusively. so I had a question about destruction of Vulkan surface at the end of the windows ",
       "status": "pending"
     },
     {
@@ -869,6 +947,7 @@
       "points": 21,
       "comments": 3,
       "link": "https://www.reddit.com/r/vulkan/comments/1scj3va/why_doesnt_amd_support_vk12_storagepushconstant8/",
+      "summary": "AMD proprietary claims to not support storagePushConstant8. Even on Windows and even on their latest top end products.\n\nRADV supports it and it works with no measurable performance penalty on rdna3/rd",
       "status": "pending"
     },
     {
@@ -877,9 +956,10 @@
       "url": "https://www.reddit.com/r/vulkan/comments/1sb2k6a/beginner_here_why_use_an_allocator/",
       "source": "r/vulkan",
       "category": "graphics",
-      "points": 59,
+      "points": 57,
       "comments": 12,
       "link": "https://www.reddit.com/r/vulkan/comments/1sb2k6a/beginner_here_why_use_an_allocator/",
+      "summary": "Title says most of it. I’m trying to create a simple game engine in C++ and Vulkan mainly by following the Vulkan Tutorial by Overv (although I’ve made some very simple optimizations), which uses the ",
       "status": "pending"
     },
     {
@@ -888,9 +968,10 @@
       "url": "https://www.reddit.com/r/vulkan/comments/1sarzzg/pro_tip_update_to_the_latest_vulkan_sdk_right_away/",
       "source": "r/vulkan",
       "category": "graphics",
-      "points": 65,
+      "points": 66,
       "comments": 6,
       "link": "https://i.redd.it/20chjom02usg1.jpeg",
+      "summary": "🎯 \"I don't update to the newest Vulkan SDK when it comes out.\" You should! The biggest value in every release is the improved **Khronos Validation Layers** — better coverage, clearer error messages, a",
       "status": "pending"
     },
     {
@@ -899,9 +980,10 @@
       "url": "https://www.reddit.com/r/productivity/comments/1r4r2bm/rproductivity_is_being_hit_hard_by_ai_generated/",
       "source": "r/productivity",
       "category": "science",
-      "points": 164,
+      "points": 163,
       "comments": 53,
       "link": "https://www.reddit.com/r/productivity/comments/1r4r2bm/rproductivity_is_being_hit_hard_by_ai_generated/",
+      "summary": "Please report any content that you believe is AI generated or is advertising content. This helps us a lot. Thank you!",
       "status": "pending"
     },
     {
@@ -910,9 +992,10 @@
       "url": "https://www.reddit.com/r/productivity/comments/1seiqta/i_started_noticing_how_my_brain_sabotages_me_when/",
       "source": "r/productivity",
       "category": "science",
-      "points": 97,
+      "points": 102,
       "comments": 28,
       "link": "https://www.reddit.com/r/productivity/comments/1seiqta/i_started_noticing_how_my_brain_sabotages_me_when/",
+      "summary": "When I try to focus on my goals or learn something, my brain does this:\n\n* Starts imagining I’ve already achieved everything and drifts into daydreaming\n* Tells me it’s too much and I can’t do it\n* Su",
       "status": "pending"
     },
     {
@@ -921,9 +1004,10 @@
       "url": "https://www.reddit.com/r/productivity/comments/1sesr62/i_tracked_every_hour_i_spent_working_for_a_month/",
       "source": "r/productivity",
       "category": "science",
-      "points": 13,
+      "points": 14,
       "comments": 2,
       "link": "https://www.reddit.com/r/productivity/comments/1sesr62/i_tracked_every_hour_i_spent_working_for_a_month/",
+      "summary": "So I've been building side projects for about 2 years now. Most weeks I'd tell myself I worked 30+ hours on my thing. Felt productive. Felt like I was grinding.\n\nThen last month I decided to actually ",
       "status": "pending"
     },
     {
@@ -935,6 +1019,7 @@
       "points": 12,
       "comments": 7,
       "link": "https://www.reddit.com/r/productivity/comments/1seppqg/i_keep_restarting_my_life_and_i_dont_know_how_to/",
+      "summary": "For a love of God, if you have the same experience, let me know. I feel so lonely and crazy!\n\nTL;DR: I keep restarting my life every time something isn’t perfect, deleting my progress and starting fro",
       "status": "pending"
     },
     {
@@ -946,6 +1031,7 @@
       "points": 10,
       "comments": 8,
       "link": "https://www.reddit.com/r/productivity/comments/1ser85f/mind_maps_for_complex_projects_will_they_keep/",
+      "summary": "Here is my current world: a big home renovation plus side project are taking most of my day. Not to complain, but i keep missing dependencies with my usual task lists. Considering a simple mind map an",
       "status": "pending"
     },
     {
@@ -957,6 +1043,7 @@
       "points": 26,
       "comments": 27,
       "link": "https://www.reddit.com/r/productivity/comments/1sejifu/remote_workers_whats_your_1_productivity_hack/",
+      "summary": "Mine is getting dressed with shoes on. No pajamas, no sweats. Something about laced-up shoes tricks my brain into work mode. What's yours?",
       "status": "pending"
     },
     {
@@ -965,108 +1052,118 @@
       "url": "https://www.reddit.com/r/productivity/comments/1seqvzo/use_dopamine_to_kickstart_productivity/",
       "source": "r/productivity",
       "category": "science",
-      "points": 4,
+      "points": 3,
       "comments": 2,
       "link": "https://www.reddit.com/r/productivity/comments/1seqvzo/use_dopamine_to_kickstart_productivity/",
+      "summary": "Dopamine is the \"Go!\" signal. It spikes when you anticipate a reward which wakes up your prefrontal cortex to help you focus.\n\nIt’s great for starting, but terrible for finishing. \n\nI've collected the",
       "status": "pending"
     },
     {
-      "id": "1se7aq9",
-      "title": "What do I do with my time now that I have it?",
-      "url": "https://www.reddit.com/r/productivity/comments/1se7aq9/what_do_i_do_with_my_time_now_that_i_have_it/",
+      "id": "1setodi",
+      "title": "Where do you fit in side hustles and/or volunteer work?",
+      "url": "https://www.reddit.com/r/productivity/comments/1setodi/where_do_you_fit_in_side_hustles_andor_volunteer/",
       "source": "r/productivity",
       "category": "science",
-      "points": 43,
-      "comments": 40,
-      "link": "https://www.reddit.com/r/productivity/comments/1se7aq9/what_do_i_do_with_my_time_now_that_i_have_it/",
+      "points": 2,
+      "comments": 0,
+      "link": "https://www.reddit.com/r/productivity/comments/1setodi/where_do_you_fit_in_side_hustles_andor_volunteer/",
+      "summary": "I work an tech-heavy office job that is relatively flexible in schedule (I work 8-ish to 5-ish give or take an hour depending on the workload). I've been doing volunteer work with a couple different o",
       "status": "pending"
     },
     {
-      "id": "1j0m0fw",
-      "title": "Need help interpreting this study about extended release naltrexone effect on grey matter",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1j0m0fw/need_help_interpreting_this_study_about_extended/",
+      "id": "1p9v6dw",
+      "title": "The School and Career Megathread!",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1p9v6dw/the_school_and_career_megathread/",
       "source": "r/neuroscience",
       "category": "science",
       "points": 7,
-      "comments": 4,
-      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11377591/?utm_source=chatgpt.com",
+      "comments": 66,
+      "link": "https://www.reddit.com/r/neuroscience/comments/1p9v6dw/the_school_and_career_megathread/",
+      "summary": "This is our career and school megathread! Some of our typical rules don't apply here. \n\n# School\n\nLooking for advice on whether neuroscience is good major? Trying to understand what it covers? Trying ",
       "status": "pending"
     },
     {
-      "id": "1j08u82",
-      "title": "Men's immune response to brain protein may explain their higher rates of Parkinson's",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1j08u82/mens_immune_response_to_brain_protein_may_explain/",
+      "id": "1p9v339",
+      "title": "Looking for Moderators",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1p9v339/looking_for_moderators/",
       "source": "r/neuroscience",
       "category": "science",
-      "points": 2,
-      "comments": 2,
-      "link": "https://medicalxpress.com/news/2025-02-men-immune-response-brain-protein.html",
+      "points": 13,
+      "comments": 6,
+      "link": "https://www.reddit.com/r/neuroscience/comments/1p9v339/looking_for_moderators/",
+      "summary": "Hello All!\n\n# Summary\n\nWe are looking for new moderators for the Neuroscience Subreddit, which is the largest single community of neuroscientists in the world. \n\nWhile the primary reason we are seekin",
       "status": "pending"
     },
     {
-      "id": "1izscah",
-      "title": "Anyone attending SFN San Diego this year and want to Surf?",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1izscah/anyone_attending_sfn_san_diego_this_year_and_want/",
+      "id": "1s5m0je",
+      "title": "Distractibility and impulsivity neural states are distinct from selective attention and modulate the implementation of spatial attention",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1s5m0je/distractibility_and_impulsivity_neural_states_are/",
       "source": "r/neuroscience",
       "category": "science",
-      "points": 2,
-      "comments": 8,
-      "link": "https://www.reddit.com/r/neuroscience/comments/1izscah/anyone_attending_sfn_san_diego_this_year_and_want/",
+      "points": 42,
+      "comments": 26,
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9378734/",
+      "summary": "can someone help me understand this? to describe why the ADHD brain struggles to prioritise information. Instead of just \"low dopamine,\" it’s a timing and filtering failure involving three key players",
       "status": "pending"
     },
     {
-      "id": "1iyl2o0",
-      "title": "\"Reshaped functional connectivity gradients in acute ischemic stroke\" on Neuroimage Clinical",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1iyl2o0/reshaped_functional_connectivity_gradients_in/",
+      "id": "1s3h2ht",
+      "title": "Acetylcholine demixes heterogeneous dopamine signals for learning and moving | Nature Neuroscience",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1s3h2ht/acetylcholine_demixes_heterogeneous_dopamine/",
       "source": "r/neuroscience",
       "category": "science",
-      "points": 3,
-      "comments": 1,
-      "link": "https://www.sciencedirect.com/science/article/pii/S2213158225000257",
+      "points": 108,
+      "comments": 13,
+      "link": "https://www.nature.com/articles/s41593-026-02227-x",
+      "summary": null,
       "status": "pending"
     },
     {
-      "id": "1itvj1w",
-      "title": "OCD dataset",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1itvj1w/ocd_dataset/",
+      "id": "1rz194d",
+      "title": "Can I get an educated take on this article? - \"A Drosophila computational brain model reveals sensorimotor processing\"",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1rz194d/can_i_get_an_educated_take_on_this_article_a/",
       "source": "r/neuroscience",
       "category": "science",
-      "points": 10,
+      "points": 22,
+      "comments": 12,
+      "link": "https://www.nature.com/articles/s41586-024-07763-9",
+      "summary": "This paper is being thrown around in conspiracy-adjacent circles as an example of how we've learned to \"upload consciousness\" and the imminence of consciousness transfer, immortality, \"digital humans\"",
+      "status": "pending"
+    },
+    {
+      "id": "1ryayo8",
+      "title": "A neuroscience study used brain scans collected over six months to build personalised models that accurately track chronic pain fluctuations in real time, finding each patient's pain signature is neurologically unique and cannot be generalised across individuals.",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1ryayo8/a_neuroscience_study_used_brain_scans_collected/",
+      "source": "r/neuroscience",
+      "category": "science",
+      "points": 83,
       "comments": 10,
-      "link": "https://www.reddit.com/r/neuroscience/comments/1itvj1w/ocd_dataset/",
+      "link": "https://www.nature.com/articles/s41593-026-02221-3",
+      "summary": null,
       "status": "pending"
     },
     {
-      "id": "1iskoth",
-      "title": "A new study in mice maps the brain regions that turn off instinctive fears",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1iskoth/a_new_study_in_mice_maps_the_brain_regions_that/",
+      "id": "1rw2odi",
+      "title": "Music as a scientific metaphor for mind and brain (2026)",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1rw2odi/music_as_a_scientific_metaphor_for_mind_and_brain/",
+      "source": "r/neuroscience",
+      "category": "science",
+      "points": 17,
+      "comments": 2,
+      "link": "https://www.sciencedirect.com/science/article/pii/S0149763426001004?via%3Dihub",
+      "summary": "# Abstract\n\nMetaphors have long played multiple roles in conceptualizing the mind and brain, guiding the development and refinement of theoretical models and empirical questions. Early analogies (comp",
+      "status": "pending"
+    },
+    {
+      "id": "1ruhjzi",
+      "title": "Evaluating music interventions to treat depression in people living with dementia",
+      "url": "https://www.reddit.com/r/neuroscience/comments/1ruhjzi/evaluating_music_interventions_to_treat/",
       "source": "r/neuroscience",
       "category": "science",
       "points": 10,
-      "comments": 7,
-      "link": "https://www.pnas.org/post/journal-club/mouse-brain-turns-off-instinctive-fears",
-      "status": "pending"
-    },
-    {
-      "id": "1iskfyx",
-      "title": "Neuroscience 7e E-book",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1iskfyx/neuroscience_7e_ebook/",
-      "source": "r/neuroscience",
-      "category": "science",
-      "points": 10,
-      "comments": 5,
-      "link": "https://drive.google.com/drive/folders/1pNvzD4Z0nxUx7KlEX6i2rygQ07ZeTTP2?usp=sharing",
-      "status": "pending"
-    },
-    {
-      "id": "1ioyhag",
-      "title": "Diseases causing liquefaction of thalamic area of sheep brain?",
-      "url": "https://www.reddit.com/r/neuroscience/comments/1ioyhag/diseases_causing_liquefaction_of_thalamic_area_of/",
-      "source": "r/neuroscience",
-      "category": "science",
-      "points": 8,
-      "comments": 5,
-      "link": "https://www.reddit.com/r/neuroscience/comments/1ioyhag/diseases_causing_liquefaction_of_thalamic_area_of/",
+      "comments": 4,
+      "link": "https://www.nature.com/articles/s43587-025-01055-1",
+      "summary": null,
       "status": "pending"
     },
     {
@@ -1082,6 +1179,7 @@
         "top7",
         "discuss"
       ],
+      "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "status": "pending"
     },
     {
@@ -1098,6 +1196,7 @@
         "418challenge",
         "showdev"
       ],
+      "summary": "This is a submission for the DEV April Fools Challenge  Quantum Collapse is a React editor that...",
       "status": "pending"
     },
     {
@@ -1115,6 +1214,7 @@
         "tutorial",
         "ai"
       ],
+      "summary": "Navigating a large codebase for the first time is painful. You clone the repo, realize there are 300...",
       "status": "pending"
     },
     {
@@ -1132,6 +1232,7 @@
         "ai",
         "typescript"
       ],
+      "summary": "AI orchestrators receive significant attention; however, when deployments become latent and costly,...",
       "status": "pending"
     },
     {
@@ -1148,6 +1249,7 @@
         "motivation",
         "writing"
       ],
+      "summary": "It's full on Spring here. Stuff is blooming and things are covered in pollen. Our sprouts are getting...",
       "status": "pending"
     },
     {
@@ -1165,6 +1267,7 @@
         "productivity",
         "discuss"
       ],
+      "summary": "If you use Claude Code, Cursor, Codex, or Gemini CLI, you probably have an AGENTS.md or CLAUDE.md...",
       "status": "pending"
     },
     {
@@ -1182,6 +1285,7 @@
         "productivity",
         "promptengineering"
       ],
+      "summary": "Something I see constantly is people trying to solve the \"my AI forgets everything\" problem by making...",
       "status": "pending"
     },
     {
@@ -1199,6 +1303,7 @@
         "webdev",
         "opensource"
       ],
+      "summary": "When you scrape flight data from airport websites across 85+ countries, you quickly discover that...",
       "status": "pending"
     },
     {
@@ -1216,6 +1321,7 @@
         "ai",
         "auth"
       ],
+      "summary": "The MCP Dev Summit NYC wrapped April 3. Here's the signal — what shipped, what changed in the auth landscape, and what it means for your Python MCP code right now.",
       "status": "pending"
     },
     {
@@ -1233,6 +1339,7 @@
         "gemini",
         "desktopbuddy"
       ],
+      "summary": "Hey everyone.  I don't know if you feel the same way when coding, but while current AI coding...",
       "status": "pending"
     },
     {
@@ -1250,6 +1357,7 @@
         "claude",
         "automation"
       ],
+      "summary": "The serial bottleneck   You have a plan with six batches of AI-driven work: build the auth...",
       "status": "pending"
     },
     {
@@ -1267,6 +1375,7 @@
         "devops",
         "npm"
       ],
+      "summary": "Two malicious versions of Axios were published to npm on March 31, 2026, hiding a dependency that...",
       "status": "pending"
     },
     {
@@ -1284,6 +1393,7 @@
         "opensource",
         "security"
       ],
+      "summary": "In January, a tweet stopped me mid-scroll.  Someone was remembering a breach from 2022. The Red...",
       "status": "pending"
     },
     {
@@ -1301,6 +1411,7 @@
         "showdev",
         "opensource"
       ],
+      "summary": "It Started with a Simple Question   \"How fast is it?\"  That's the question I always ask when...",
       "status": "pending"
     },
     {
@@ -1317,6 +1428,7 @@
         "metamorphose",
         "buddhism"
       ],
+      "summary": "#26 The Ledger of Flames            Not \"Personality\" but \"Soul\"—and Not Even \"Soul\"—   We...",
       "status": "pending"
     }
   ]

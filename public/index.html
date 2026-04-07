@@ -163,6 +163,23 @@
 
     .card-title a:hover { color: var(--accent); }
 
+    .card-summary {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.5;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      background: rgba(255,255,255,0.03);
+      border-left: 2px solid var(--border);
+      border-radius: 0 4px 4px 0;
+    }
+
+    .card-summary.loading {
+      color: var(--text-dim);
+      font-style: italic;
+      opacity: 0.5;
+    }
+
     .card-meta {
       font-size: 12px;
       color: var(--text-dim);
@@ -367,7 +384,10 @@
         <div class="card" id="card-${item.id}">
           <div class="card-source">${item.source}</div>
           <div class="card-title">
-            <a href="${item.link || item.url}" target="_blank">${item.title}</a>
+            <a href="${item.link || item.url}" target="_blank">${escHtml(item.title)}</a>
+          </div>
+          <div class="card-summary ${item.summary ? '' : 'loading'}" id="summary-${item.id}">
+            ${item.summary ? escHtml(item.summary) : 'Loading summary...'}
           </div>
           <div class="card-meta">
             <span>${item.points || 0} pts</span>
@@ -384,6 +404,9 @@
           </div>
         </div>
       `).join('');
+
+      // Auto-fetch summaries for items that don't have one
+      fetchMissingSummaries(filtered);
     }
 
     function setFilter(f) {
@@ -493,6 +516,69 @@
           </div>
         `;
       }).join('');
+    }
+
+    function escHtml(str) {
+      if (!str) return '';
+      return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    // Summary fetching — batched, max 6 concurrent
+    const summaryCache = {};
+    let activeFetches = 0;
+    const MAX_CONCURRENT = 6;
+    const fetchQueue = [];
+
+    function processFetchQueue() {
+      while (activeFetches < MAX_CONCURRENT && fetchQueue.length > 0) {
+        const job = fetchQueue.shift();
+        activeFetches++;
+        fetchSummaryFor(job.item).finally(() => {
+          activeFetches--;
+          processFetchQueue();
+        });
+      }
+    }
+
+    async function fetchMissingSummaries(items) {
+      for (const item of items) {
+        if (item.summary || summaryCache[item.id]) continue;
+        const articleUrl = item.url || item.link;
+        if (!articleUrl) continue;
+        fetchQueue.push({ item });
+      }
+      processFetchQueue();
+    }
+
+    async function fetchSummaryFor(item) {
+      const articleUrl = item.url || item.link;
+      try {
+        const res = await fetch(`/api/summarize?url=${encodeURIComponent(articleUrl)}`);
+        const data = await res.json();
+        const el = document.getElementById(`summary-${item.id}`);
+        if (data.summary) {
+          item.summary = data.summary;
+          summaryCache[item.id] = data.summary;
+          if (el) {
+            el.textContent = data.summary;
+            el.classList.remove('loading');
+          }
+        } else {
+          summaryCache[item.id] = '—';
+          if (el) {
+            el.textContent = 'No summary available';
+            el.classList.remove('loading');
+            el.style.opacity = '0.4';
+          }
+        }
+      } catch {
+        const el = document.getElementById(`summary-${item.id}`);
+        if (el) {
+          el.textContent = 'No summary available';
+          el.classList.remove('loading');
+          el.style.opacity = '0.4';
+        }
+      }
     }
 
     // Keyboard shortcuts

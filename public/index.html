@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>skill-notes</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --text-dim: #8b949e;
+      --accent: #58a6ff;
+      --green: #3fb950;
+      --red: #f85149;
+      --orange: #d29922;
+      --purple: #bc8cff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    header h1 span { color: var(--accent); }
+
+    .header-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .header-actions button {
+      padding: 6px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .header-actions button:hover { border-color: var(--accent); }
+
+    .stats {
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .stats strong { color: var(--accent); }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 0;
+      padding: 0 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tab {
+      padding: 12px 20px;
+      cursor: pointer;
+      color: var(--text-dim);
+      border-bottom: 2px solid transparent;
+      font-size: 14px;
+    }
+
+    .tab.active {
+      color: var(--text);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab .badge {
+      background: var(--border);
+      color: var(--text-dim);
+      padding: 1px 8px;
+      border-radius: 10px;
+      font-size: 12px;
+      margin-left: 6px;
+    }
+
+    .tab.active .badge { background: rgba(88,166,255,0.2); color: var(--accent); }
+
+    /* Filter bar */
+    .filter-bar {
+      padding: 12px 24px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-chip {
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-dim);
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .filter-chip.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(88,166,255,0.1);
+    }
+
+    /* Cards */
+    .cards {
+      padding: 16px 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      transition: border-color 0.15s;
+    }
+
+    .card:hover { border-color: var(--accent); }
+
+    .card-source {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+
+    .card-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .card-title a:hover { color: var(--accent); }
+
+    .card-meta {
+      font-size: 12px;
+      color: var(--text-dim);
+      margin-bottom: 12px;
+    }
+
+    .card-meta span { margin-right: 12px; }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .card-actions select {
+      padding: 5px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 12px;
+      flex-grow: 1;
+    }
+
+    .btn-keep {
+      padding: 5px 16px;
+      border-radius: 6px;
+      border: 1px solid var(--green);
+      background: rgba(63,185,80,0.15);
+      color: var(--green);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .btn-keep:hover { background: rgba(63,185,80,0.3); }
+
+    .btn-skip {
+      padding: 5px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-dim);
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .btn-skip:hover { border-color: var(--red); color: var(--red); }
+
+    /* Saved animation */
+    .card.saved {
+      border-color: var(--green);
+      opacity: 0.5;
+      pointer-events: none;
+      transition: opacity 0.3s, border-color 0.3s;
+    }
+
+    .card.skipped {
+      opacity: 0;
+      height: 0;
+      padding: 0;
+      margin: 0;
+      border: none;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    /* Notes view */
+    .notes-list {
+      padding: 16px 24px;
+    }
+
+    .note-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .note-item .note-cat {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      background: rgba(188,140,255,0.15);
+      color: var(--purple);
+    }
+
+    /* Empty state */
+    .empty {
+      text-align: center;
+      padding: 80px 24px;
+      color: var(--text-dim);
+    }
+
+    .empty h2 { margin-bottom: 8px; color: var(--text); }
+
+    .empty code {
+      background: var(--surface);
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    /* Category colors */
+    .cat-ai { color: var(--green); }
+    .cat-graphics { color: var(--purple); }
+    .cat-tech { color: var(--accent); }
+    .cat-science { color: var(--orange); }
+    .cat-flutter { color: #02569B; }
+    .cat-cpp { color: #f34b7d; }
+    .cat-metal { color: #c0c0c0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><span>skill</span>-notes</h1>
+    <div class="header-actions">
+      <span class="stats" id="stats"></span>
+      <button onclick="finishSession()">Done for today</button>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <div class="tab active" data-tab="inbox" onclick="switchTab('inbox')">
+      Inbox <span class="badge" id="inbox-count">0</span>
+    </div>
+    <div class="tab" data-tab="saved" onclick="switchTab('saved')">
+      Saved <span class="badge" id="saved-count">0</span>
+    </div>
+  </div>
+
+  <div class="filter-bar" id="filter-bar"></div>
+
+  <div id="inbox-view">
+    <div class="cards" id="cards"></div>
+  </div>
+
+  <div id="saved-view" style="display:none">
+    <div class="notes-list" id="notes-list"></div>
+  </div>
+
+  <div class="empty" id="empty-state" style="display:none">
+    <h2>No items in inbox</h2>
+    <p>Run <code>npm run fetch</code> to collect today's trends, then <code>npm start</code></p>
+  </div>
+
+  <script>
+    const CATEGORIES = [
+      { value: 'ai', label: 'AI / LLM' },
+      { value: 'graphics', label: 'Graphics / 3D' },
+      { value: 'tech', label: 'Tech / General' },
+      { value: 'science', label: 'Science' },
+      { value: 'flutter', label: 'Flutter / Mobile' },
+      { value: 'cpp', label: 'C++ / Systems' },
+      { value: 'metal', label: 'Metal / Vulkan' },
+      { value: 'productivity', label: 'Productivity' },
+    ];
+
+    let state = { items: [], filename: null, filter: 'all', savedNotes: [] };
+
+    async function loadInbox() {
+      const res = await fetch('/api/inbox');
+      const data = await res.json();
+      state.items = (data.items || []).filter(it => it.status === 'pending');
+      state.filename = data.filename;
+      renderInbox();
+      updateStats();
+
+      if (state.items.length === 0) {
+        document.getElementById('empty-state').style.display = 'block';
+        document.getElementById('inbox-view').style.display = 'none';
+      }
+    }
+
+    async function loadNotes() {
+      const res = await fetch('/api/notes');
+      state.savedNotes = await res.json();
+      document.getElementById('saved-count').textContent = state.savedNotes.length;
+    }
+
+    function renderInbox() {
+      const container = document.getElementById('cards');
+      const filtered = state.filter === 'all'
+        ? state.items
+        : state.items.filter(it => it.category === state.filter);
+
+      document.getElementById('inbox-count').textContent = state.items.length;
+
+      // Build filter chips
+      const sources = [...new Set(state.items.map(it => it.category))];
+      const filterBar = document.getElementById('filter-bar');
+      filterBar.innerHTML = `<div class="filter-chip ${state.filter === 'all' ? 'active' : ''}"
+        onclick="setFilter('all')">All</div>` +
+        sources.map(s => `<div class="filter-chip ${state.filter === s ? 'active' : ''}"
+          onclick="setFilter('${s}')">${s}</div>`).join('');
+
+      container.innerHTML = filtered.map(item => `
+        <div class="card" id="card-${item.id}">
+          <div class="card-source">${item.source}</div>
+          <div class="card-title">
+            <a href="${item.link || item.url}" target="_blank">${item.title}</a>
+          </div>
+          <div class="card-meta">
+            <span>${item.points || 0} pts</span>
+            <span>${item.comments || 0} comments</span>
+          </div>
+          <div class="card-actions">
+            <select id="cat-${item.id}">
+              ${CATEGORIES.map(c =>
+                `<option value="${c.value}" ${c.value === item.category ? 'selected' : ''}>${c.label}</option>`
+              ).join('')}
+            </select>
+            <button class="btn-keep" onclick="keepItem('${item.id}')">Keep</button>
+            <button class="btn-skip" onclick="skipItem('${item.id}')">Skip</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setFilter(f) {
+      state.filter = f;
+      renderInbox();
+    }
+
+    async function keepItem(id) {
+      const item = state.items.find(it => it.id === id);
+      if (!item) return;
+
+      const category = document.getElementById(`cat-${id}`).value;
+      const card = document.getElementById(`card-${id}`);
+      card.classList.add('saved');
+
+      await fetch('/api/keep', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ item, category })
+      });
+
+      await fetch('/api/skip', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ itemId: id, filename: state.filename })
+      });
+
+      setTimeout(() => {
+        state.items = state.items.filter(it => it.id !== id);
+        renderInbox();
+        updateStats();
+        loadNotes();
+      }, 400);
+    }
+
+    async function skipItem(id) {
+      const card = document.getElementById(`card-${id}`);
+      card.classList.add('skipped');
+
+      await fetch('/api/skip', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ itemId: id, filename: state.filename })
+      });
+
+      setTimeout(() => {
+        state.items = state.items.filter(it => it.id !== id);
+        renderInbox();
+        updateStats();
+      }, 300);
+    }
+
+    async function finishSession() {
+      if (!state.filename) return;
+      await fetch('/api/done', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ filename: state.filename })
+      });
+      state.items = [];
+      renderInbox();
+      updateStats();
+      document.getElementById('empty-state').style.display = 'block';
+      document.getElementById('empty-state').querySelector('h2').textContent = 'Session complete!';
+      document.getElementById('empty-state').querySelector('p').textContent =
+        'Your kept notes are saved. Run git add & push to sync to GitHub.';
+      document.getElementById('inbox-view').style.display = 'none';
+    }
+
+    function updateStats() {
+      document.getElementById('stats').innerHTML =
+        `<strong>${state.items.length}</strong> items remaining`;
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelector(`[data-tab="${tab}"]`).classList.add('active');
+
+      if (tab === 'inbox') {
+        document.getElementById('inbox-view').style.display = 'block';
+        document.getElementById('saved-view').style.display = 'none';
+        document.getElementById('filter-bar').style.display = 'flex';
+      } else {
+        document.getElementById('inbox-view').style.display = 'none';
+        document.getElementById('saved-view').style.display = 'block';
+        document.getElementById('filter-bar').style.display = 'none';
+        renderNotes();
+      }
+    }
+
+    function renderNotes() {
+      const container = document.getElementById('notes-list');
+      if (state.savedNotes.length === 0) {
+        container.innerHTML = '<div class="empty"><h2>No saved notes yet</h2><p>Keep items from the Inbox to build your collection</p></div>';
+        return;
+      }
+
+      container.innerHTML = state.savedNotes.map(note => {
+        const title = note.content.split('\n')[0].replace('# ', '');
+        return `
+          <div class="note-item">
+            <div>
+              <span class="note-cat">${note.category}</span>
+              <span style="margin-left:8px">${title}</span>
+            </div>
+            <span style="font-size:12px;color:var(--text-dim)">${note.filename}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'SELECT') return;
+      const firstItem = state.items[0];
+      if (!firstItem) return;
+
+      if (e.key === 'k' || e.key === 'K') keepItem(firstItem.id);
+      if (e.key === 's' || e.key === 'S') skipItem(firstItem.id);
+    });
+
+    // Init
+    loadInbox();
+    loadNotes();
+  </script>
+</body>
+</html>

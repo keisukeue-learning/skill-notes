@@ -1,0 +1,14 @@
+{
+  "name": "skill-notes",
+  "version": "1.0.0",
+  "description": "Personal tech curation - fetch trends, pick what matters, store as markdown",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "fetch": "bash scripts/fetch-trends.sh",
+    "curate": "bash scripts/fetch-trends.sh && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

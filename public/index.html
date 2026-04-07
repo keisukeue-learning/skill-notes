@@ -288,13 +288,14 @@
     }
 
     /* Category colors */
-    .cat-ai { color: var(--green); }
-    .cat-graphics { color: var(--purple); }
-    .cat-tech { color: var(--accent); }
-    .cat-science { color: var(--orange); }
-    .cat-flutter { color: #02569B; }
-    .cat-cpp { color: #f34b7d; }
-    .cat-metal { color: #c0c0c0; }
+    .cat-ai-tools { color: var(--green); }
+    .cat-python-ai { color: #3572A5; }
+    .cat-claude-code { color: var(--orange); }
+    .cat-integration { color: var(--accent); }
+    .cat-sound-ai { color: var(--purple); }
+    .cat-automation { color: #f85149; }
+    .cat-creative-tech { color: #ff79c6; }
+    .cat-new-langs { color: #dea584; }
   </style>
 </head>
 <body>
@@ -332,14 +333,14 @@
 
   <script>
     const CATEGORIES = [
-      { value: 'ai', label: 'AI / LLM' },
-      { value: 'graphics', label: 'Graphics / 3D' },
-      { value: 'tech', label: 'Tech / General' },
-      { value: 'science', label: 'Science' },
-      { value: 'flutter', label: 'Flutter / Mobile' },
-      { value: 'cpp', label: 'C++ / Systems' },
-      { value: 'metal', label: 'Metal / Vulkan' },
-      { value: 'productivity', label: 'Productivity' },
+      { value: 'ai-tools', label: 'AI Tools (Claude/Codex/Agents)' },
+      { value: 'python-ai', label: 'Python AI Libraries' },
+      { value: 'claude-code', label: 'Claude Code / Skills / Config' },
+      { value: 'integration', label: 'Integrations (Notion/Slack/n8n)' },
+      { value: 'sound-ai', label: 'Sound / Audio AI' },
+      { value: 'automation', label: 'Automation / Workflows' },
+      { value: 'creative-tech', label: 'Creative Tech / Generative' },
+      { value: 'new-langs', label: 'New Languages (Rust/Zig/Go)' },
     ];
 
     let state = { items: [], filename: null, filter: 'all', savedNotes: [] };
